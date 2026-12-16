@@ -1,6 +1,7 @@
 // One-Liner Laughs: A Beginner's Joke Bounty (make.fun entry)
 // Gate 1-200 characters, one friendly line. Two beats: the joke told,
 // then the plant's countable escape. Kicker stays short.
+// Verified 2026-12-16: entry is 114 chars, gate check static + run PASS.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
